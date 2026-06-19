@@ -1,0 +1,31 @@
+public class AppListBuilder {
+
+    public static void main(String[] args) {
+
+        // Create a StringBuilder object
+        StringBuilder apps = new StringBuilder();
+
+        // Build a comma-separated list of apps
+        apps.append("WhatsApp")
+            .append(", ")
+            .append("Instagram")
+            .append(", ")
+            .append("Zomato")
+            .append(", ")
+            .append("Flipkart");
+
+        // Print the original list
+        System.out.println("Original App List:");
+        System.out.println(apps.toString());
+
+        // Replace "Flipkart" with "Spotify"
+        int start = apps.lastIndexOf("Flipkart");
+        int end = start + "Flipkart".length();
+
+        apps.replace(start, end, "Spotify");
+
+        // Print the updated list
+        System.out.println("\nUpdated App List:");
+        System.out.println(apps.toString());
+    }
+}

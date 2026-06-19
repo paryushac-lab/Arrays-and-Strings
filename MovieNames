@@ -1,0 +1,22 @@
+public class MovieNames {
+
+
+    public static void main(String[] args) {
+
+        // String array containing favorite movies
+        String[] movieNames = {
+            "3 Idiots",
+            "KGF Chapter 2",
+            "Pushpa",
+            "Avengers: Endgame",
+            "Bahubali 2"
+        };
+
+        System.out.println("My Favorite Movies:");
+
+        // Print each movie name
+        for (int i = 0; i < movieNames.length; i++) {
+            System.out.println(movieNames[i]);
+        }
+    }
+}

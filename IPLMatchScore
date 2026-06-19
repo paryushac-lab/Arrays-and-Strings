@@ -1,0 +1,31 @@
+public class IPLMatchScores {
+
+    public static void main(String[] args) {
+
+        // 2D array: 3 teams × 4 matches
+        int[][] matchScores = {
+            {180, 165, 190, 175}, // Team 1
+            {155, 200, 170, 185}, // Team 2
+            {210, 195, 180, 160}  // Team 3
+        };
+
+        // Team names
+        String[] teamNames = {
+            "Mumbai Indians",
+            "Chennai Super Kings",
+            "Royal Challengers Bengaluru"
+        };
+
+        // Calculate and print total runs for each team
+        for (int i = 0; i < matchScores.length; i++) {
+
+            int totalRuns = 0;
+
+            for (int j = 0; j < matchScores[i].length; j++) {
+                totalRuns += matchScores[i][j];
+            }
+
+            System.out.println(teamNames[i] + " Total Runs: " + totalRuns);
+        }
+    }
+}

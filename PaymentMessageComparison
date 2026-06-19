@@ -1,0 +1,16 @@
+public class PaymentMessageComparison {
+
+    public static void main(String[] args) {
+
+        // Expected and actual messages
+        String expectedMessage = "Payment Successful";
+        String actualMessage = "payment successful";
+
+        // Compare strings ignoring case
+        if (expectedMessage.equalsIgnoreCase(actualMessage)) {
+            System.out.println("Messages Match");
+        } else {
+            System.out.println("Messages Do Not Match");
+        }
+    }
+}
